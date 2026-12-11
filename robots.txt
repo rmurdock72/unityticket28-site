@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://unityticket28.com/sitemap.xml
